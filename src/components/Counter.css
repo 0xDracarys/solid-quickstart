@@ -1,20 +1,18 @@
 .increment {
   font-family: inherit;
-  font-size: inherit;
-  padding: 1em 2em;
-  color: #335d92;
-  background-color: rgba(68, 107, 158, 0.1);
-  border-radius: 2em;
-  border: 2px solid rgba(68, 107, 158, 0);
-  outline: none;
-  width: 200px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  padding: 1rem 2.4rem;
+  color: #082f49;
+  background: linear-gradient(135deg, #7dd3fc, #a5b4fc);
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  min-width: 220px;
   font-variant-numeric: tabular-nums;
+  box-shadow: 0 14px 30px rgba(56, 189, 248, .35);
+  transition: transform .15s ease, box-shadow .15s ease;
 }
-
-.increment:focus {
-  border: 2px solid #335d92;
-}
-
-.increment:active {
-  background-color: rgba(68, 107, 158, 0.2);
-}
+.increment:hover { transform: translateY(-2px); box-shadow: 0 18px 36px rgba(56, 189, 248, .45); }
+.increment:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.increment:active { transform: translateY(0); }
