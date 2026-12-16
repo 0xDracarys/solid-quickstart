@@ -1,40 +1,44 @@
+* { box-sizing: border-box; }
 body {
-  font-family: Gordita, Roboto, Oxygen, Ubuntu, Cantarell,
-    'Open Sans', 'Helvetica Neue', sans-serif;
+  margin: 0;
+  font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  color: #eef4ff;
+  background:
+    radial-gradient(900px 520px at 15% 10%, rgba(56, 189, 248, .45), transparent 60%),
+    radial-gradient(800px 500px at 85% 90%, rgba(167, 139, 250, .5), transparent 60%),
+    linear-gradient(140deg, #0b1e4b, #123a7a 55%, #1d2a6b);
+  min-height: 100vh;
 }
-
-a {
-  margin-right: 1rem;
+nav.topnav {
+  display: flex; gap: .5rem; align-items: center;
+  max-width: 1080px; margin: 0 auto; padding: 1.25rem 1.5rem;
 }
-
+nav.topnav a {
+  color: #dbeafe; text-decoration: none; font-weight: 600;
+  padding: .5rem 1rem; border-radius: 999px;
+}
+nav.topnav a:hover, nav.topnav a:focus-visible {
+  background: rgba(255,255,255,.16); outline: 2px solid rgba(255,255,255,.55); outline-offset: 2px;
+}
+nav.topnav .brand { margin-right: auto; font-size: 1.05rem; letter-spacing: .04em; }
 main {
+  max-width: 1080px; margin: 0 auto; padding: 3.5rem 1.5rem 5rem;
+  display: grid; grid-template-columns: 1.15fr .85fr; gap: 2.5rem; align-items: center;
+}
+.eyebrow { text-transform: uppercase; letter-spacing: .22em; font-size: .78rem; font-weight: 700; color: #7dd3fc; }
+h1 { font-size: clamp(2.6rem, 6vw, 4.6rem); line-height: 1.02; margin: .6rem 0 1rem; font-weight: 800; }
+.lede { font-size: 1.15rem; line-height: 1.65; color: #c7dbff; max-width: 34rem; }
+.lede a { color: #fff; font-weight: 700; }
+.glass {
+  background: rgba(255,255,255,.12);
+  border: 1px solid rgba(255,255,255,.28);
+  border-radius: 24px; padding: 2rem;
+  backdrop-filter: blur(14px);
+  box-shadow: 0 30px 70px rgba(2, 10, 40, .45);
   text-align: center;
-  padding: 1em;
-  margin: 0 auto;
 }
-
-h1 {
-  color: #335d92;
-  text-transform: uppercase;
-  font-size: 4rem;
-  font-weight: 100;
-  line-height: 1.1;
-  margin: 4rem auto;
-  max-width: 14rem;
-}
-
-p {
-  max-width: 14rem;
-  margin: 2rem auto;
-  line-height: 1.35;
-}
-
-@media (min-width: 480px) {
-  h1 {
-    max-width: none;
-  }
-
-  p {
-    max-width: none;
-  }
+.glass h2 { margin: 0 0 .4rem; font-size: 1rem; text-transform: uppercase; letter-spacing: .18em; color: #bae6fd; }
+.glass p { color: #dbeafe; line-height: 1.55; margin: .4rem 0 1.4rem; }
+@media (max-width: 760px) {
+  main { grid-template-columns: 1fr; padding-top: 1.5rem; }
 }

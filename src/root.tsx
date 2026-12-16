@@ -25,8 +25,7 @@ export default function Root() {
       <Body>
         <Suspense>
           <ErrorBoundary>
-            <A href="/">Index</A>
-            <A href="/about">About</A>
+            <nav class="topnav"><A class="brand" href="/">◆ Solid Quickstart</A><A href="/">Index</A><A href="/about">About</A></nav>
             <Routes>
               <FileRoutes />
             </Routes>
